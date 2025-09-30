@@ -1,8 +1,0 @@
-
-*** E-Certificate Summary: Silver - Resource Saver Tier Recognition ***
-Date Issued: 2025-09-30
-Guest: David Chen (G2002)
-Achievement Details (vs. Benchmark):
-- Water Usage: 350.0 L/Night (Savings: 12.5%)
-- Energy Usage: 13.2 kWh/Night (Savings: 11.7%)
-Verification ID: CERT-G2002-202509301920
